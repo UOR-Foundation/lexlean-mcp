@@ -223,3 +223,7 @@ run (no Lean toolchain where this was written); the lists are those of the statu
 CI job `lexlean / verify` runs it. The validator of `TL-16` rejects, in the test, a required
 member removed, an integer given as a string, a constant that differs, a member the schema does not
 list, a value that is not an array and a diagnostic without its message.
+
+## Repository vulnerability reporting
+
+The measurements above remain project-owned threat-model evidence, not a reporting or deployment authorization policy. Report vulnerabilities privately through the [Foundation security policy](https://github.com/UOR-Foundation/.github/blob/main/SECURITY.md). Do not disclose secrets or vulnerability details in public issues. Supported local versions, delegated response roles and private intake availability are not independently established. Preserve the single-principal loopback boundary and documented residual risks; no remote service exposure or release is authorized here. See [GOVERNANCE.md](GOVERNANCE.md).

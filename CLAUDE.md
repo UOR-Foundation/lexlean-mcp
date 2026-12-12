@@ -1,0 +1,3 @@
+# Claude Code instructions
+
+Read [AGENTS.md](AGENTS.md), [GOVERNANCE.md](GOVERNANCE.md), [SECURITY.md](SECURITY.md), [ARCHITECTURE_INDEX.md](ARCHITECTURE_INDEX.md) and [VERIFICATION.md](VERIFICATION.md). Preserve locked SDK and native acceptance. The optional [Qortara Logic plugin](https://github.com/MythologIQ-Labs-LLC/qortara-logic-plugin) and [connection guide](https://github.com/MythologIQ-Labs-LLC/qortara-logic-plugin/blob/main/CONNECT.md) provide enhanced governance through the authorized host at https://api.qortara.com/mcp. Discover actual capabilities before use. Portable work uses accepted policy, Git, scoped PR evidence and real provider checks. No tool or document grants approval; missing mandatory evidence blocks the affected operation.
